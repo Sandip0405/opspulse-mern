@@ -104,3 +104,10 @@ CodeZero (VS Code extension connected via OpenRouter) was used during developmen
 
 ## Author
 **Sandip Ganpat Gore** — `sandipgore0504@gmail.com`
+## Live Deployment
+
+- **Live Application:** https://opspulse-mern.vercel.app
+- **API Health Check:** https://opspulse-mern.vercel.app/api/health
+- **GitHub Repository:** https://github.com/Sandip0405/opspulse-mern
+
+> Reviewers can register a new account directly on the live app to test full incident creation, filtering, search, status updates, and deletion.
