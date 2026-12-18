@@ -18,6 +18,15 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', service: 'OpsPulse API' });
 });
 
+app.use(async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (error) {
+    next(error);
+  }
+});
+
 app.use('/api/auth', authRoutes);
 app.use('/api/incidents', incidentRoutes);
 app.use(errorHandler);
